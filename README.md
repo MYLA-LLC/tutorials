@@ -30,11 +30,9 @@ A <a href="https://discord.gg/Kp4dNHbmcJ" class="text-accent underline">Discord<
 
 Please feel free to report any issues, or leave suggestions!
 
-## (Latest Features) v2.9.0 - PoE Gold Meter & Instance Alert
+## (Latest Features) v2.10.0 - D4 S15: Hell's Legacy
 
-- **Path of Exile:**
-  - **Gold Meter:** Track gold in real time on the dashboard and as an in-game overlay
-  - **Instance Alert:** Warns when town instances are at risk of expiring, matching Path of Exile 2
+- **Diablo IV:** Data has been updated for Season 15 - Hell's Legacy
 
 Full changelog: [dIVa User Guide](https://myla-llc.github.io/tutorials/docs/dIVa/).
 

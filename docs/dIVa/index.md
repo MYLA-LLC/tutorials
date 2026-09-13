@@ -31,6 +31,10 @@ Maximize your efficiency in every gaming session with dIVa!
 
 ## Changelog
 
+### v2.10.0 - D4 S15: Hell's Legacy
+
+- **Diablo IV:** Data has been updated for Season 15 - Hell's Legacy.
+
 ### v2.9.0 - PoE Gold Meter & Instance Alert
 
 - **Path of Exile:**
