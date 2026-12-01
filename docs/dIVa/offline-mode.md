@@ -2,16 +2,18 @@
 title: Offline Mode
 ---
 
-The Offline Mode feature allows you to manage Characters and track Speed Leveling progress even when game events are unavailable or not yet supported.
+Offline Mode lets you manage characters and track Speed Leveling when game events are unavailable.
 
-Perfect for games in beta (like Path of Exile 2) or when game integration is temporarily unavailable. Characters marked as offline can manually track leveling milestones every 10 levels, providing a balanced solution that lets you monitor progress without excessive manual intervention.
+Use it when a supported game's events are down. You advance milestones every 10 levels.
+
+Diablo II: Resurrected is supported in Offline Mode only, since Overwolf has deprecated its game events.
 
 ### How to Use Offline Mode
 
 1. Create a new Character offline. Steps on how to do this can be found in the [Characters](./characters#adding-a-new-character) section.
 2. Your new Character will automatically be set to Offline Mode, identifiable by the offline icon.
-3. Start tracking from the Dashboard screen with a 2-second long press on the Start button.
-   - Please note that starting offline leveling will flag your character, making it ineligible for the Best Run tracker, but you will still be able to track your personal progress.
+3. Start tracking from the Dashboard screen with a 2-second long press on the Start button. The in-game overlay shows Start only after that first offline start.
+   - Offline runs track your personal progress; Best Run records live-tracked runs.
 4. Track your leveling progress by manually updating milestones every 10 levels.
 
 <span className="center">
@@ -20,7 +22,7 @@ Perfect for games in beta (like Path of Exile 2) or when game integration is tem
 
 </span>
 
-5. When game integration becomes available for your game, simply log in with your Character selected. dIVa tries to match your offline run to the live game character automatically. If it cannot decide, you will see the [Character Resolution screen](./characters#syncing-game-characters).
+5. When game integration becomes available for your game, simply log in with your Character selected. dIVa tries to match your offline alias to the live game character automatically. If it cannot decide, you will see the [Character Resolution screen](./characters#syncing-game-characters).
 
 ### Original Video Overview
 

@@ -2,7 +2,8 @@
 title: Meter Log & History
 ---
 
-Track and analyze your meter session data with detailed logging and filtering capabilities.
+Track and analyze your meter session data with detailed logging and filtering capabilities.\
+Meter Log and History need a Premium subscription.
 
 <span className="center">
 
@@ -13,7 +14,7 @@ Track and analyze your meter session data with detailed logging and filtering ca
 ## Functionality
 
 - **Session History:** View all your meter sessions with detailed statistics including averages, duration, and timestamps.
-- **Date Range Filtering:** Filter sessions by specific date ranges for precise historical analysis and targeted data exploration.
+- **Date Range Filtering (History):** Filter sessions by specific date ranges for precise historical analysis and targeted data exploration.
 - **Type Filtering:** Filter sessions by meter type (Gold, Experience, etc.) to focus on specific data.
 - **Sorting Options:** Sort sessions by start time or average resource rate per second (r/s).
 - **Tag System:** Add custom tags to sessions for better organization and quick filtering.
@@ -52,7 +53,6 @@ Track and analyze your meter session data with detailed logging and filtering ca
 
 </span>
 
-- Filter by date range for precise historical analysis
 - Filter by meter type (Gold/Experience)
 - Sort by start time or average rate
 - Search sessions by custom tags
@@ -70,7 +70,7 @@ Track and analyze your meter session data with detailed logging and filtering ca
 - Add custom tags to sessions for organization
 - Pins last used quick tag for auto-tagging consecutive sessions
 
-## Settings & Customization
+## View Options
 
 <span className="center">
 
@@ -78,9 +78,12 @@ Track and analyze your meter session data with detailed logging and filtering ca
 
 </span>
 
-- **Show Timestamp:** Toggle showing/hiding timestamp columns for cleaner view.
-- **Limit Data to Character:** Filter sessions for current active Character when enabled.
-- **Pin Last Quick Tag:** Pin your last used Tags for automatic tagging of consecutive sessions.
+The gear opens **View Options**:
+
+- **Show Timestamp:** Toggle showing/hiding timestamp columns for cleaner view. On by default.
+- **Limit Data to Character:** Show only the active character's sessions. On by default. Shown only for games with characters.
+- **Pin Last Quick Tag:** Pin your last used Tags for automatic tagging of consecutive sessions. Off by default.
+- **Quick Tags:** Up to 5 tags, each up to 12 characters. Defaults: Helltide, Hordes, NM Dungeon, and Pit.
 
 ## History View & Data Insights
 
@@ -102,7 +105,7 @@ Track and analyze your meter session data with detailed logging and filtering ca
 
 </span>
 
-History View is available by clicking the **Expand to History** button on the Meter Log, or by clicking the **History** button on the Menu (if you are not on the Dashboard). It is a more comprehensive view of your farming sessions - it allows you to see more data and sort it in a more detailed way.
+History View is available by clicking the **Expand to History** button on the Meter Log, or by clicking the **History** button on the left sidebar (if you are not on the Dashboard). Meter Log itself is on the Dashboard [right column](./dashboard.md#sidebar-navigation). It is a more comprehensive view of your farming sessions - it allows you to see more data and sort it in a more detailed way.
 
 :::info[Collapsible Date Range Filter]
 The Date Range Filter is a new collapsible section in the History filter menu that provides advanced date-based filtering capabilities:
@@ -144,7 +147,7 @@ The Date Range Filter is a new collapsible section in the History filter menu th
 - **Full Controls:** Navigate through many sessions with First/Previous/Next controls
 
 :::info[When to Use Each View]
-**Meter Log:** Available on the Dashboard as a quick overview of recent sessions, use alongside dashboard Meters while actively farming and checking latest results
+**Meter Log:** On the Dashboard right column as a quick overview of recent sessions, use alongside dashboard Meters while actively farming and checking latest results
 
-**History View:** Icon on Menu when not on the Dashboard, best used if you prefer to play with Meter Overlays. Perfect for deep analysis, data cleanup, bulk operations, and comprehensive session management
+**History View:** Icon on the primary sidebar when not on the Dashboard, best used if you prefer to play with Meter Overlays. Perfect for deep analysis, data cleanup, bulk operations, and comprehensive session management
 :::

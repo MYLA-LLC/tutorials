@@ -20,32 +20,60 @@ The settings screen dynamically adjusts based on the game you are logged into.
 - **Discord:** Community server link.
 - **Character warning:** Shown when no character is detected for the active game \
   (often related to Overwolf game event status).
+- **Subscribe:** On a free plan, a callout offers to remove ads and unlock Premium.
 
-### Quick Actions
+### Settings Column
 
-Three action cards at the top open focused areas. Each opens a view within Settings (use **Settings** at the bottom to return).
+On Settings pages, a second icon column next to the sidebar opens the other settings areas:
 
-| Card             | Purpose                                                                                                                     |
-| ---------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| **Subscription** | Manage your plan through Tebex.                                                                                             |
-| **Key Bindings** | Configure the global **Bring dIVa to Front** hotkey. See [Key Bindings](./key-bindings.md).                                 |
-| **Manage Data**  | Reset preferences, manage Best Run data, and delete stored data with granular control. See [Manage Data](./manage-data.md). |
+| Icon                 | Purpose                                                                                                                     |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| **Subscription**     | Manage your plan through Tebex.                                                                                             |
+| **Feature Settings** | Settings for each feature the game has. See [Feature Settings](#feature-settings).                                         |
+| **Key Bindings**     | Configure the global **Bring dIVa to Front** hotkey. See [Key Bindings](./key-bindings.md).                                 |
+| **Manage Data**      | Reset preferences, manage Best Run data, and delete stored data with granular control. See [Manage Data](./manage-data.md). |
+
+<a id="feature-settings"></a>
+
+### Feature Settings
+
+<span className="center">
+
+![Feature Settings](/images/dIVa/settings/feature-settings.png)
+
+</span>
+
+**Feature Settings** gathers each feature's settings in one place, with one tab per feature the current game has:
+
+- **Speed Leveling Tracker:** See [Leveling Settings](./speed-leveling-tracker.md#leveling-settings).
+- **Deaths:** See [Deaths](./deaths.md#settings).
+- **Sigils** (Diablo IV): See [Sigil Settings](./sigils.md#settings).
+
+The same settings open from the gear on each feature. When the game has none, the page says **No Feature Settings available.**
 
 ### General Options
 
 - **Language:** English, Deutsch, 한국어, Español, Português, Français.
 - **Theme:** Dynamic (follows active game) or a fixed game theme. See [Themes](#themes).
-- **In-Game Sidebar Overlay:** Controls whether the compact [In-Game Overlay](./in-game-overlay.md) strip appears while you are in-game.
-  - **Auto-detect:** Shows the strip on a **single monitor**; hides it when **multiple monitors** are detected.
-  - **Enabled:** Always shows the In-Game Overlay in-game.
-  - **Disabled:** Hides the In-Game Overlay; use the dashboard sidebar only.
+- **In-Game Overlay:** Controls whether the compact [sidebar strip](./in-game-overlay.md) appears while you are in-game.
+  - **Auto-detect:** Shows the strip on a single monitor. Hides it when more than one monitor is detected.
+  - **Enabled:** Always shows the strip in-game.
+  - **Disabled:** Hides the strip. Use the dashboard sidebar only.
 
-### Game Configuration
+### Game Overlays
 
-Shown for the game you are logged into (for example, **Diablo 4 Configuration**):
+A card named for the current game, such as **Diablo 4 Overlays**, lists the overlays that game has.
 
-- **Overlay options** (Experience Overlay, Gold Overlay, Instance Alert Overlay, and others depending on the game): Default overlay placement for that feature. Toggles in Settings stay aligned when you open or close features from the [dashboard sidebar](./dashboard.md) or [In-Game Overlay](./in-game-overlay.md).
-- **Open Features Window:** When enabled, Inventory and Tier List Catalog open in a separate feature window instead of the dashboard pane.
+- Meters and Instance Alert use an **Off** / **On** slider. Instance Alert starts **Off**.
+- Deaths uses **Off**, **Overlay**, or **Both**. It starts **Off**.
+
+The sliders stay in step with the [dashboard sidebar](./dashboard.md) and the [in-game strip](./in-game-overlay.md).
+
+### Open in Their Own Window
+
+A second card is labeled **Open in their own Window**.
+
+- **Dungeons & Sigils** (Diablo IV): on opens Dungeons and Sigils in their own window. Off opens them in the dashboard. It starts on.
 
 <a id="themes"></a>
 
@@ -60,7 +88,9 @@ Customize your dIVa experience with game-specific themes that match your favorit
   - **Vessel of Hatred:** Embrace the new jungle green aesthetics with the Diablo IV expansion theme
     - Active for Diablo IV
   - **Path of Exile:** Experience the gritty midnight blue atmosphere of Wraeclast
-    - Active for Path of Exile 2
+    - Active for Path of Exile and Path of Exile 2
+  - **Azeroth:** Gold for every coin you loot and deep blue for the skies of Azeroth, a theme made for the classic grind
+    - Active for WoW: Forever
 - **Enhanced Visuals:** Revamped UI elements, icons, and color schemes to match each game's unique aesthetic
 
 <span className="center">

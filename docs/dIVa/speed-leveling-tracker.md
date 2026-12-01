@@ -21,7 +21,7 @@ title: Speed Leveling Tracker
 
 - **Time Comparison:** The Best Run feature allows users to compare their current time with their best (fastest) run for that milestone and levels.
 - **Color-coded Feedback:** The elapsed time is color-coded to provide immediate feedback. Green indicates you are faster than your best run, while red indicates you are slower.
-- **Offline Progress Exclusion:** If you have leveled offline, your completed run will not qualify to be stored as your Best Run. The Best Run is reserved for the automated leveling progress since it is more precise and provides the full leveling detail.
+- **Live Runs:** Best Run records live-tracked runs, which carry the full leveling detail.
 - **Level Cap Changes:** When the supported level cap increases (for example, after a game patch), completing a run to the new cap counts as a new Best Run even if your total time is not faster than a previous run at a lower cap.
 
 ### Manage Best Run
@@ -41,7 +41,7 @@ See [Manage Data](./manage-data.md) for the full data-management screen.
 
 ## Leveling Overlay
 
-The Leveling Overlay provides a clear visual interface in-game to track your leveling progress in real-time. You can open or close it from the [In-Game Overlay](./in-game-overlay.md) strip or from the dashboard sidebar. It includes essential information and controls for managing your leveling milestones efficiently.
+The Leveling Overlay provides a clear visual interface in-game to track your leveling progress in real-time. You can open or close it from the [In-Game Overlay](./in-game-overlay.md) strip or from the [Dashboard](./dashboard.md#sidebar-navigation) right column (the second bar next to Dashboard). It includes essential information and controls for managing your leveling milestones efficiently.
 
 - **Milestone Display:** Indicates the current milestone in your leveling journey. The milestone number updates automatically as you progress.
 - **Total Elapsed Time:** The overlay shows the total time elapsed since the start of the leveling progress.
@@ -55,9 +55,17 @@ The Leveling Overlay provides a clear visual interface in-game to track your lev
 
 </span>
 
+- **Load Last Character:** While no character is loaded, the overlay offers to load your last character offline.
+
+### Level Caps
+
+Leveling ends at the game's level cap: Diablo IV 70 (then Paragon up to 300), Path of Exile and Path of Exile 2 100, WoW: Forever 60, and Diablo II: Resurrected 100.
+
+<a id="leveling-settings"></a>
+
 ## Leveling Settings
 
-Located next to the Close button, the Leveling Settings offer customization for better user experience while tracking leveling progress.
+Open them from the gear on the Speed Leveling Tracker, or from **Settings → Feature Settings → Speed Leveling Tracker**.
 
 <span className="center">
 
@@ -65,8 +73,11 @@ Located next to the Close button, the Leveling Settings offer customization for 
 
 </span>
 
-- **Name and Save Button:** Users can set a custom name for the tracker. The Save button is located next to the name field, allowing the user to save the custom name for future reference.
-- **Overlay Text Sizes:** Includes a slider that lets users adjust the size of the overlay text, making the display more readable according to their preference.
-- **Automation Settings:**
-  - **Auto-start:** When enabled, the tracker automatically starts when a Character logs in.
-  - **Auto-stop:** When enabled, the tracker automatically stops when Character logs out.
+- **Name and Save Button:** Set a custom name for the tracker, then click **Save**.
+- **Overlay Text Sizes:** Three dropdowns, **Milestone**, **Total Time**, and **Difference**, each from Smallest to Largest. Defaults: Larger, Normal, and Smallest.
+- **Automation:**
+  - **Auto Start:** Starts the tracker automatically when a character logs in. On by default.
+  - **Auto Stop:** Stops the tracker automatically when the character logs out. On by default.
+- **Best Difference:** Shows how far ahead of or behind your Best Run you are.
+  - **Show in Overlay:** On the in-game overlay. On by default.
+  - **Show in Dashboard:** On the dashboard tracker. On by default.

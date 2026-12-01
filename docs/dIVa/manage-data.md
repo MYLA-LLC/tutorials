@@ -2,7 +2,7 @@
 title: Manage Data
 ---
 
-Open from the **Manage Data** action card on the main [Settings](./settings.md) screen.
+Open from the **Manage Data** icon in the [Settings](./settings.md#settings-column) column.
 
 The screen has up to three sections. When you are logged into a game, a game-specific section appears at the top; **dIVa Options** and the **Danger Zone** are always available.
 
@@ -27,34 +27,36 @@ Icon actions on the right:
 
 #### Characters
 
-- **Delete:** Removes all character profiles and related local data for the current game, including leveling temp data.
+- **Delete:** Removes all characters for the current game, including their meter history, lifetime rates, and death records, plus leveling temp data.
+
+#### Deaths
+
+Shown for every game that has [Deaths](./deaths.md).
+
+- **Delete:** Removes sitting and lifetime Deaths totals for the current game. Does not delete Gold/XP meter sessions.
 
 #### Meters
 
-For each available meter (Experience, Gold, and others depending on the game), open the row menu:
-
-- **Summary:** Deletes summary and session aggregate data for that meter.
-- **History:** Deletes stored meter session history for that meter.
-- **All:** Deletes summary and history for that meter.
+Each available meter (Experience, Gold) has one **Delete All** button. It deletes that meter's summary, lifetime averages, and session history for the current game.
 
 See also: [Meter Log & History](./meter-log-and-history.md).
 
 #### Settings
 
-- **Reset:** Restores game-specific preferences to defaults (overlay options, feature toggles, and related game settings). Character, meter, and inventory data are not removed.
+- **Reset:** Restores game-specific preferences to defaults (overlay sliders, feature toggles, and related game settings). Character, meter, and inventory data are not removed.
 
 ### dIVa Options
 
 Application-wide reset actions that do not delete gameplay data:
 
-- **Theme & Language:** Resets theme, language, and **In-Game Sidebar Overlay** mode to defaults.
+- **Theme & Language:** Resets theme, language, and **In-Game Overlay** mode to defaults.
 - **Layout:** Resets window layout and navigation to defaults.
 
 ### Danger Zone
 
 Destructive actions at the bottom of the screen:
 
-- **Delete \{game\} Data:** Removes all stored data for the current game, including characters, meters, inventory, Best Run, and tier list data. Game preferences are kept. The app stays open.
+- **Delete \{game\} Data:** Removes all stored data for the current game, including characters, meters, deaths, inventory, Best Run, and game preferences, then **shuts down** the application.
 - **Delete All dIVa Data:** Removes **all** dIVa data across every supported game and **shuts down** the application.
 
 ### Confirmation

@@ -2,7 +2,7 @@
 
 # dIVa
 
-A dynamic interface with visual analytics, dIVa elevates your aRPG journey with real-time statistics and intelligent overlays, Speed Leveling, and more! Supports PoE2, PoE, D4 and D2R
+A dynamic interface with visual analytics, dIVa elevates your aRPG journey with real-time statistics and intelligent overlays, Speed Leveling, and more! Supports PoE2, PoE, D4, D2R, and WoW: Forever
 
 [Tutorial](https://myla-llc.github.io/tutorials/docs/dIVa/)
 
@@ -14,6 +14,7 @@ _Designed for true enthusiasts, **dIVa** is your ultimate aRPG analytics compani
 - Path of Exile
 - Diablo IV
 - Diablo II: Resurrected
+- WoW: Forever
 
 dIVa supports multiple languages, allowing you to enjoy the full experience in your preferred language!
 
@@ -30,9 +31,12 @@ A <a href="https://discord.gg/Kp4dNHbmcJ" class="text-accent underline">Discord<
 
 Please feel free to report any issues, or leave suggestions!
 
-## (Latest Features) v2.10.0 - D4 S15: Hell's Legacy
+## v3.0.0
 
-- **Diablo IV:** Data has been updated for Season 15 - Hell's Legacy
+- **WoW: Forever:** Gold tracked down to the copper, split into earned and spent, plus Speed Leveling to 60 and a dedicated Azeroth theme.
+- **Dashboard:** Redesigned so you can arrange widgets the way you play. Drag a widget by its header to stack it with the others, or pull it out into its own column. The window grows as you open more, and Maximize fills the screen so your columns share that space.
+- **Deaths:** Track how many times your character has died this session, plus a total for that character and an all-time total for the game. Show it on the dashboard, in-game, or both. Available in Diablo IV, Path of Exile, and Path of Exile 2. While the character is offline, add a death the game missed, or remove one you added by mistake.
+- **Settings:** Consolidated into a single hub so you can configure every feature from one place.
 
 Full changelog: [dIVa User Guide](https://myla-llc.github.io/tutorials/docs/dIVa/).
 

@@ -2,9 +2,9 @@
 title: Key Bindings
 ---
 
-Open from the **Key Bindings** action card on the main [Settings](./settings.md) screen.
+Open from the **Key Bindings** icon in the [Settings](./settings.md#settings-column) column.
 
-dIVa supports a global Overwolf hotkey to bring dIVa to the front while in-game, without alt-tabbing through the taskbar.
+dIVa supports a global Overwolf hotkey to bring dIVa to the front while in-game, without alt-tabbing through the taskbar. The default binding is **Ctrl+F12**.
 
 <span className="center">
 
@@ -42,10 +42,10 @@ The **Set Key Binding** dialog opens when you edit a hotkey. It shows the action
 
 1. Press the key combination you want (for example, `Ctrl + Shift + F`).
 2. **Shift**, **Ctrl**, and **Alt** buttons above the preview highlight while those modifiers are held.
-3. The preview area shows modifiers as you hold them (for example, `Ctrl +`). As soon as you press a letter, number, or function key, the full combination is captured.
+3. The preview area shows modifiers as you hold them (for example, `Ctrl +`). As soon as you press a non-modifier key, the full combination is captured. That can be a letter, number, or function key, or a key such as an arrow, Space, Enter, Home, or Page Up.
 4. Click **Save** to apply the binding, press another combination to change it, or **Cancel** to discard changes. Press **Esc** to close without saving.
 
-A valid binding must include a letter, number, or function key. Modifier-only combinations (for example, Ctrl alone) are not accepted.
+A valid binding must include a non-modifier key. Modifier-only combinations (for example, Ctrl alone) are not accepted.
 
 Supported modifiers are **Shift**, **Ctrl**, and **Alt**. The Windows key is not supported.
 

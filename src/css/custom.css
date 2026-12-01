@@ -93,8 +93,19 @@ html.docs-doc-page[class*="docs-doc-id-dIVa/"][data-theme="dark"] {
   text-align: center;
 }
 
+.full-width-table.left-aligned table th,
+.full-width-table.left-aligned table td {
+  text-align: left;
+}
+
 .side-by-side > p {
   display: flex;
   justify-content: space-evenly;
   align-items: center;
+  gap: 1rem;
+}
+
+.side-by-side img {
+  min-width: 0;
+  max-width: calc(50% - 0.5rem);
 }

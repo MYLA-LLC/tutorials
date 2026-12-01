@@ -7,7 +7,7 @@ const sidebars: SidebarsConfig = {
     {
       type: "category",
       label: "Features",
-      items: ["characters", "meters", "meter-log-and-history", "speed-leveling-tracker", "offline-mode", "instance-alert"],
+      items: ["characters", "meters", "deaths", "meter-log-and-history", "speed-leveling-tracker", "offline-mode", "instance-alert"],
     },
     {
       type: "category",
@@ -24,11 +24,6 @@ const sidebars: SidebarsConfig = {
       type: "category",
       label: "Diablo IV",
       items: ["dungeons", "sigils"],
-    },
-    {
-      type: "category",
-      label: "Path of Exile 2",
-      items: ["class-detection"],
     },
   ],
 };

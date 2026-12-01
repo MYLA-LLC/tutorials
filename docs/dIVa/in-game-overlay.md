@@ -8,7 +8,7 @@ title: In-Game Overlay
 
 </span>
 
-Controlled by **Settings → In-Game Sidebar Overlay**:
+The dropdown is labeled **In-Game Overlay**. It controls this sidebar strip.
 
 | Setting         | Behavior                                                                                             |
 | --------------- | ---------------------------------------------------------------------------------------------------- |
@@ -20,47 +20,55 @@ Controlled by **Settings → In-Game Sidebar Overlay**:
 
 ### Available Features
 
-Game-dependent controls on the overlay strip:
+What you see depends on the game. See the [games table](./index.md#games-supported).
 
-- Speed Leveling Tracker
-- Experience Meter
-- Gold Meter
-- Instance Alert (Path of Exile / Path of Exile 2)
-- Sigils (Diablo IV)
+- Speed Leveling Tracker — every supported game Overwolf can detect
+- Experience Meter — Diablo IV, Path of Exile, Path of Exile 2, and WoW: Forever
+- Gold Meter — Diablo IV, Path of Exile, Path of Exile 2, and WoW: Forever
+- [Deaths](./deaths.md) — every supported game. WoW: Forever and Diablo II: Resurrected count deaths by hand.
+- Instance Alert — Path of Exile and Path of Exile 2
+- Sigils — Diablo IV
 
-### Feature Modes
+**Load Last Character** sits at the top of the strip while no character is loaded and you have played one before. Click it to load your last character offline. The strip grows by one button while it shows.
 
-Features fall into two groups depending on how the dashboard and in-game overlay interact.
+<span className="center">
 
-**Exclusive**: Experience Meter, Gold Meter, Instance Alert
+![In-Game Overlay with Load Last Character](/images/dIVa/in-game-overlay-load-last-character.png)
 
-- The feature lives on the dashboard **or** on your game screen, not both.
-- Overlay preference in **Settings → Game Configuration** decides the default surface.
-- Opening the feature on one surface moves it from the other.
+</span>
 
-**Dual**: Speed Leveling Tracker, Sigils
+## Where a Feature Can Sit
 
-- The dashboard view and in-game can both be opened at the same time.
-- The dashboard sidebar controls the dashboard view; the overlay strip controls the in-game widget.
-- The overlay toggle inside the feature only opens or closes the in-game widget.
+**One Place at a Time:** Experience Meter, Gold Meter, and Instance Alert.
+
+- The feature is on the dashboard or on your game screen, not both.
+- The **Off** / **On** slider on the overlays card chooses the place. The card is named for the current game, such as **Diablo 4 Overlays**.
+- Opening it on one place moves it off the other.
+
+**Both at Once:** Speed Leveling Tracker, Deaths, and Sigils.
+
+- The dashboard view and the in-game widget can be open together.
+- The dashboard sidebar opens the dashboard view. This strip opens the in-game widget.
+- The overlay toggle inside Speed Leveling or Sigils only opens or closes the in-game widget.
+- Deaths uses a slider with three stops: **Off**, **Overlay**, and **Both**.
 
 ### Dashboard vs. In-Game Overlay
 
-The **Dashboard** sidebar and **In-Game Overlay** strip each control their own surface.
+The Dashboard sidebar and this strip each control their own place. On the Dashboard, meters and Speed Leveling sit in the [right column](./dashboard.md#sidebar-navigation). This strip stays a single column in-game.
 
 #### Highlighting
 
 - **Dashboard sidebar**
   - **Leveling / Sigils:** Active when the dashboard view is open whether it be on the dashboard or in the feature window.
-  - **Meters:** Active when the meter is open on the dashboard or overlay (while on the Dashboard route).
+  - **Meters:** Active when the meter is open on the dashboard or overlay (while you are on the Dashboard). The right column uses the same highlighting.
 - **In-Game Overlay strip:** Active when that feature's in-game widget is open.
 
 #### Dashboard
 
-| Feature               | Behavior                                                                                                                                                                                                                                                         |
-| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Meters**            | Follow overlay preference in **Settings → Game Configuration**.<br />Preference **off**: dashboard pane (migrates from overlay if needed).<br />Preference **on**: overlay only; if already on overlay, click closes overlay without opening the dashboard pane. |
-| **Leveling / Sigils** | Opens or closes the dashboard view only (Leveling panel or Sigils per **Open Features Window**);<br />does not affect the in-game overlay.                                                                                                                       |
+| Feature               | Behavior                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Meters**            | Follow the **Off** / **On** slider on the overlays card (for example **Diablo 4 Overlays**).<br />**Off**: dashboard pane (moves off the overlay if needed).<br />**On**: overlay only. If it is already on the overlay, the click closes the overlay and does not open the dashboard pane.<br />While the game is not running and the slider is **On**, the Dashboard button for that meter is disabled. The tooltip says **Game is not running.** _Play_ on an open meter uses the same tooltip. |
+| **Leveling / Sigils** | Opens or closes the dashboard view only. Sigils follows **Dungeons & Sigils** under **Open in their own Window**.<br />This does not open or close the in-game widget.                                                                                                                                                                                                                                                                                                                             |
 
 #### In-Game Overlay
 
@@ -72,7 +80,7 @@ The **Dashboard** sidebar and **In-Game Overlay** strip each control their own s
 
 #### Overlay Toggles
 
-- **Settings → Game Configuration** (Meter overlays)
-  - Toggling migrates an open meter between dashboard and overlay.
-- **Speed Leveling Tracker** panel or **Inventory** (Overlay toggle)
+- The overlays card, such as **Diablo 4 Overlays** (meter sliders)
+  - Moving the slider shifts an open meter between the dashboard and the overlay.
+- **Speed Leveling Tracker** panel or **Sigils** (Overlay toggle)
   - Opens or closes the in-game widget only; does not open, close, or navigate the dashboard view.
