@@ -22,14 +22,12 @@ Diablo II: Resurrected is supported in Offline Mode only, since Overwolf has dep
 
 </span>
 
-5. When game integration becomes available for your game, simply log in with your Character selected. dIVa tries to match your offline alias to the live game character automatically. If it cannot decide, you will see the [Character Resolution screen](./characters#syncing-game-characters).
+5. When game integration becomes available for your game, simply log in with your Character selected. dIVa tries to match your offline alias to the live game character automatically, even if you closed dIVa in between. If you leveled it offline, a notification says **Merged offline data into \{alias\}.** If it cannot decide, you will see the [Character Resolution screen](./characters#syncing-game-characters).
 
-### Original Video Overview
+### Video Tutorial
 
-<iframe
-  width="560"
-  height="315"
-  src="https://www.youtube.com/embed/z41na98UL7c"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-  allowFullScreen
-></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/txrYizkaxY4?si=hFa4HXT7GOfjJ7E8" 
+  title="dIVa Offline Mode Tutorial" frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+  </iframe>
