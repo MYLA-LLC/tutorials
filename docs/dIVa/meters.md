@@ -26,7 +26,7 @@ Meters by game:
 - **Recent Average:** Your usual gold or experience per second for this alias. Recent play counts the most, so it follows you as your character and farming spots change. It appears once dIVa has learned your pace.
 - **Start** and **Stop:** Start and stop the meter. While the game is not running, Start is disabled and the tooltip says **Game is not running.** With no character loaded, it says **No character active**.
 - **Close:** Stops the meter and closes it.
-- **Max level:** The Experience Meter cannot start once your character is at max level. In Diablo IV, it keeps counting Paragon experience after level 60.
+- **Max level:** The Experience Meter cannot start once your character is at max level. In Diablo IV, it keeps counting Paragon experience after level 70.
 - **Event warning:** When game events for a meter are unavailable or unstable, a warning shows under the meter.
 
 <a id="pace-bar"></a>

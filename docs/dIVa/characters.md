@@ -53,7 +53,6 @@ A hidden alias still counts: its name cannot be reused, **Load Last Character** 
 
 - Enter a **First Name** and **Surname** (2–12 letters each, starting with a capital, no letter three times in a row) and a level from 1 to 60.
 - Characters match by name only, not realm.
-- When several aliases fit a login, the one whose saved gold matches the game is picked.
 
 <a id="syncing-game-characters"></a>
 
@@ -71,7 +70,7 @@ dIVa picks without asking when:
 - **No alias exists yet:** it creates one named after your character.
 - **You loaded an alias offline** and it fits.
 - **One alias fits.**
-- **Several fit** and one is your favorite, the only one with matching gold (WoW: Forever), the only one synced before, or the only visible one.
+- **Several fit** and one is your favorite, the only one synced before, or the only visible one.
 - **None fits** and your character name is free as an alias. In Diablo IV this also needs no lower-level alias of that character.
 
 Except for an alias you loaded offline, the pick must have been played in the last 30 days.

@@ -1,5 +1,6 @@
 ---
 title: dIVa
+hide_title: true
 displayed_sidebar: dIVaSidebar
 ---
 
@@ -35,6 +36,11 @@ Overwolf has deprecated the game events for _Diablo II: Resurrected_, so it is s
 </div>
 
 ## Changelog
+
+### v3.0.5
+
+- **Path of Exile 2 (v1.0.0):**
+  - Added new classes for full release!
 
 ### v3.0.0
 

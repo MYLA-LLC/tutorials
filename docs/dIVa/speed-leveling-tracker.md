@@ -77,7 +77,7 @@ Open them from the gear on the Speed Leveling Tracker, or from **Settings → Fe
 - **Overlay Text Sizes:** Three dropdowns, **Milestone**, **Total Time**, and **Difference**, each from Smallest to Largest. Defaults: Larger, Normal, and Smallest.
 - **Automation:**
   - **Auto Start:** Starts the tracker automatically when a character logs in. On by default.
-  - **Auto Stop:** Stops the tracker automatically when the character logs out. On by default.
+  - **Auto Stop:** Stops the tracker automatically when the character logs out or the game closes. On by default.
 - **Best Difference:** Shows how far ahead of or behind your Best Run you are.
   - **Show in Overlay:** On the in-game overlay. On by default.
   - **Show in Dashboard:** On the dashboard tracker. On by default.
